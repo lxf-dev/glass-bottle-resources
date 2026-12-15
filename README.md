@@ -35,6 +35,21 @@ All guides: [shinyglassbottle.com/guides/](https://www.shinyglassbottle.com/guid
 
 ## Product Categories
 
+<table>
+<tr>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/whiskey-bottle/"><img src="images/whiskey-glass-bottle-wholesale.jpg" width="200" alt="750 ml square whiskey glass bottle with diamond embossing, wholesale"><br>Whiskey bottles</a></td>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/vodka-bottles/"><img src="images/vodka-glass-bottle-wholesale.jpg" width="200" alt="Vodka glass bottle, wholesale and custom"><br>Vodka bottles</a></td>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/tequila-bottles/"><img src="images/tequila-glass-bottle-wholesale.jpg" width="200" alt="Tequila glass bottle, wholesale and custom"><br>Tequila bottles</a></td>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/brandy-bottles/"><img src="images/brandy-glass-bottle-wholesale.jpg" width="200" alt="Brandy glass bottle, wholesale and custom"><br>Brandy bottles</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/wine-bottles/"><img src="images/wine-glass-bottle-wholesale.jpg" width="200" alt="Wine and liqueur glass bottle, wholesale"><br>Wine bottles</a></td>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/custom-bottles/"><img src="images/custom-glass-bottle-oem.jpg" width="200" alt="Custom OEM glass bottle with logo decoration"><br>Custom OEM bottles</a></td>
+<td align="center"><a href="https://www.shinyglassbottle.com/products/perfume-bottles/"><img src="images/perfume-glass-bottle-wholesale.jpg" width="200" alt="Square perfume glass bottle with gold collar and black cap"><br>Perfume bottles</a></td>
+<td></td>
+</tr>
+</table>
+
 - [Whiskey bottles](https://www.shinyglassbottle.com/products/whiskey-bottle/)
 - [Vodka bottles](https://www.shinyglassbottle.com/products/vodka-bottles/)
 - [Tequila bottles](https://www.shinyglassbottle.com/products/tequila-bottles/)
